@@ -1,0 +1,11 @@
+{
+  "name": "io-auto-clicker-blog",
+  "version": "1.0.0",
+  "description": "IO Auto Clicker - Free Download Guide & Complete Tutorial",
+  "private": true,
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": ["auto clicker", "mouse clicker", "click automation"],
+  "license": "MIT"
+}
